@@ -4,7 +4,8 @@
     "@commitlint/config-conventional": "^20.3.1",
     "commitizen": "^4.3.1",
     "cz-git": "^1.12.0",
-    "husky": "^9.1.7"
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7"
   },
   "scripts": {
     "prepare": "husky"
@@ -13,5 +14,11 @@
     "commitizen": {
       "path": "node_modules/cz-git"
     }
+  },
+  "lint-staged": {
+    "*.{js,vue,ts}": [
+      "eslint --fix",
+      "prettier --write"
+    ]
   }
 }
